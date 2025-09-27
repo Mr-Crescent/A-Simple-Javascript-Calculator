@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url(./pexels-egil-sjøholt-1906658.jpg);
+    background-size: cover;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bolder;
+}
+
+.calculator {
+    width: 20em;
+    height: 32.5em;
+    background: #eaedef;
+    margin: 0 auto;
+    position: relative;
+    top: 7.25em;
+    border-radius: 15px;
+}
+
+.results {
+    height: 7.5em;
+    background-color: rgb(99, 155, 212);
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.keyboard {
+    height: 25em;
+    padding-left: 1em;
+}
+
+.results-sec {
+    text-align: right;
+    height: 1.25em;
+    margin: 0 1.25em;
+    padding-top: 1.25em;
+    font-size: 1.1rem;
+    color: #1601ff;
+}
+
+.input-sec {
+    text-align: right;
+    height: 3.75em;
+    font-size: 1.875rem;
+    margin: 0.625em 1.25em;
+}
+
+.operator, .number, .empty {
+    width: 3.125em;
+    height: 3.125em;
+    margin: 0.9375em;
+    border-radius: 50%;
+    border-width: 0;
+    font-weight: bolder;
+}
+
+.number, .empty {
+    background-color: #eaedef;
+}
+
+.number, .operator {
+    cursor: pointer;
+}
+
+.operator:active, .number:active {
+    transition: 10ms;
+    transform: scale(1.5);
+}
+
+.operator:focus, .number:focus, .empty:focus {
+    outline: 0;
+}
+
+button:nth-child(4){
+    background-color: #20b2aa;
+}
+
+button:nth-child(8){
+    background-color: #ffa500;
+}
+
+button:nth-child(12){
+    background-color: #f08080;
+}
+
+button:nth-child(16){
+    background-color: #7d93e0;
+}
+
+button:nth-child(20){
+    background-color: #9477af;
+}
